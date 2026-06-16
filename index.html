@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grifo Controladores e Empilhadeiras | Soluções Logísticas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="navbar animate-fade-in">
+            <div class="logo-area">
+                <img src="image_6a6c54.png" alt="Grifo Logo" class="main-logo logo-pulse">
+            </div>
+            
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#como-funciona">Como Funciona</a></li>
+                <li><a href="#sobre-nos">Sobre Nós</a></li>
+                <li><a href="#depoimentos">Depoimentos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+            
+            <div class="nav-contact">
+                <a href="tel:14998284291" class="phone-link">
+                    <span class="phone-icon">📞</span> (14) 99828-4291
+                </a>
+                <a href="#contato" class="btn-cta btn-shine">Solicitar Orçamento</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-container">
+            <div class="hero-text animate-slide-up">
+                <div class="top-badge animate-pulse-slow">⚡ Atendimento Disponível Agora</div>
+                <h1>Soluções em <span>Tecnologia Industrial</span> para a sua Empresa</h1>
+                <p>Na Grifo Controladores, garantimos soluções confiáveis no reparo de controladores de empilhadeiras elétricas. Atuação a nível nacional com o mais alto padrão técnico.</p>
+                
+                <div class="hero-badges">
+                    <div class="badge hover-scale">🔹 Diagnóstico gratuito</div>
+                    <div class="badge hover-scale">🕒 Atendimento em até 24h</div>
+                    <div class="badge hover-scale">🛡️ 90 dias de garantia</div>
+                </div>
+                
+                <div class="hero-buttons">
+                    <a href="https://wa.me/5514998284291" target="_blank" class="btn-cta btn-shine">Solicitar Orçamento</a>
+                    <a href="#servicos" class="btn-secondary">Ver Serviços</a>
+                </div>
+            </div>
+            
+            <div class="hero-image-wrapper animate-fade-in-right">
+                <div class="hero-main-image">[Imagem: Técnico em Bancada de Testes Avançada]</div>
+                <div class="floating-badge badge-top float-animation">
+                    <span class="number">2K+</span>
+                    <span class="label">Clientes Atendidos</span>
+                </div>
+                <div class="floating-badge badge-bottom float-animation-delayed">
+                    <span class="number">20+</span>
+                    <span class="label">Anos de Experiência</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicos" class="services-section">
+        <div class="section-title scroll-reveal">
+            <span>O que oferecemos</span>
+            <h2>Nossos Serviços</h2>
+            <p class="subtitle">Soluções completas em tecnologia para otimizar e manter suas operações logísticas sempre ativas.</p>
+        </div>
+
+        <div class="tab-container scroll-reveal">
+            <button class="tab-btn active" onclick="switchTab(event, 'bancada')">Serviços de Bancada</button>
+            <button class="tab-btn" onclick="switchTab(event, 'campo')">Manutenção em Campo</button>
+        </div>
+
+        <div id="bancada" class="tab-content active-content">
+            <div class="services-grid">
+                <div class="service-card scroll-reveal">
+                    <div class="card-icon wave-animation">🎛️</div>
+                    <h3>Reparo de Controladores</h3>
+                    <p>Manutenção corretiva profunda em módulos de potência, placas lógicas e inversores multimarcas.</p>
+                    <a href="#contato" class="service-link" onclick="preencherServico('Reparo de Controladores')">Solicitar serviço →</a>
+                </div>
+                <div class="service-card scroll-reveal">
+                    <div class="card-icon wave-animation">🔬</div>
+                    <h3>Bancadas de Testes</h3>
+                    <p>Simulação precisa que reproduz com exatidão o funcionamento mecânico e elétrico completo sob carga real.</p>
+                    <a href="#contato" class="service-link" onclick="preencherServico('Bancadas de Testes Avançadas')">Solicitar serviço →</a>
+                </div>
+                <div class="service-card scroll-reveal">
+                    <div class="card-icon wave-animation">📈</div>
+                    <h3>Análise Preditiva</h3>
+                    <p>Testes laboratoriais preventivos para identificar desgaste prematuro de componentes antes da falha ocorrer.</p>
+                    <a href="#contato" class="service-link" onclick="preencherServico('Análise Preditiva Eletrônica')">Solicitar serviço →</a>
+                </div>
+            </div>
+        </div>
+
+        <div id="campo" class="tab-content">
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="card-icon wave-animation">🛠️</div>
+                    <h3>Preventiva em Empilhadeiras</h3>
+                    <p>Planos programados de revisão elétrica nos sistemas de tração e elevação direto na sua planta logística.</p>
+                    <a href="#contato" class="service-link" onclick="preencherServico('Manutenção Preventiva')">Solicitar serviço →</a>
+                </div>
+                <div class="service-card">
+                    <div class="card-icon wave-animation">⚡</div>
+                    <h3>Diagnóstico de Campo</h3>
+                    <p>Visitas técnicas agendadas para parametrização, leitura de falhas em tempo real e ajustes de software.</p>
+                    <a href="#contato" class="service-link" onclick="preencherServico('Diagnóstico Local')">Solicitar serviço →</a>
+                </div>
+                <div class="service-card">
+                    <div class="card-icon wave-animation">🏗️</div>
+                    <h3>Revisão de Sistemas Flutuantes</h3>
+                    <p>Inspeção completa de chicotes elétricos, sensores de aproximação e módulos periféricos de comando.</p>
+                    <a href="#contato" class="service-link" onclick="preencherServico('Revisão de Sistemas')">Solicitar serviço →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="como-funciona" class="steps-section">
+        <div class="section-title scroll-reveal">
+            <span>Processo Simples</span>
+            <h2>Como Funciona</h2>
+            <p class="subtitle">Do primeiro contato à entrega do equipamento, garantimos um processo transparente, ágil e sem surpresas.</p>
+        </div>
+        
+        <div class="steps-wrapper">
+            <div class="steps-todo">
+                <div class="step-card scroll-reveal">
+                    <div class="step-num">01</div>
+                    <div class="step-body">
+                        <h3>Entre em Contato</h3>
+                        <p>Fale conosco por telefone, WhatsApp ou formulário. Descreva o problema e agende o envio ou visita.</p>
+                    </div>
+                </div>
+                <div class="step-card scroll-reveal">
+                    <div class="step-num">02</div>
+                    <div class="step-body">
+                        <h3>Diagnóstico Gratuito</h3>
+                        <p>Realizamos um diagnóstico técnico completo e você recebe um orçamento claro e detalhado.</p>
+                    </div>
+                </div>
+                <div class="step-card scroll-reveal">
+                    <div class="step-num">03</div>
+                    <div class="step-body">
+                        <h3>Reparo Especializado</h3>
+                        <p>Iniciamos o reparo com peças de alta qualidade, insumos originais e técnicas de engenharia reversa.</p>
+                    </div>
+                </div>
+                <div class="step-card scroll-reveal">
+                    <div class="step-num">04</div>
+                    <div class="step-body">
+                        <h3>Entrega com Garantia</h3>
+                        <p>Equipamento entregue testado e aprovado com garantia de 90 dias e total funcionamento.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="steps-image-zone scroll-reveal">
+                <div class="inner-image">[Imagem: Teste Real em Placa Eletrônica]</div>
+                <div class="warranty-card pulse-animation">
+                    <span class="check-icon">✓</span>
+                    <div>
+                        <h4>Garantia de 90 dias</h4>
+                        <p>Em todos os serviços laboratoriais realizados.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="stats-stripe">
+        <div class="stats-grid">
+            <div class="stat-item scroll-reveal">
+                <h3>2.000+</h3>
+                <p>Clientes Atendidos</p>
+            </div>
+            <div class="stat-item scroll-reveal">
+                <h3>5.000+</h3>
+                <p>Equipamentos Reparados</p>
+            </div>
+            <div class="stat-item scroll-reveal">
+                <h3>98%</h3>
+                <p>Taxa de Satisfação</p>
+            </div>
+            <div class="stat-item scroll-reveal">
+                <h3>20 anos</h3>
+                <p>De Experiência</p>
+            </div>
+        </div>
+    </div>
+
+    <section id="sobre-nos" class="about-section">
+        <div class="about-layout">
+            <div class="about-visual scroll-reveal">
+                <div class="about-photo">[Foto da Equipe Técnico Grifo]</div>
+                <div class="satisfaction-badge float-animation">
+                    <span class="percent">98%</span>
+                    <span class="lbl">de clientes satisfeitos</span>
+                </div>
+            </div>
+            <div class="about-content scroll-reveal">
+                <div class="section-title" style="text-align: left; margin-bottom: 25px;">
+                    <span>Sobre a Grifo</span>
+                    <h2>Mais de 20 anos cuidando da sua tecnologia logística</h2>
+                </div>
+                <p>A Grifo nasceu da paixão pela eletrotécnica pesada e do compromisso em oferecer soluções de alto rendimento para frotas logísticas industriais.</p>
+                
+                <div class="features-grid">
+                    <div class="feature-item hover-translate">
+                        <div class="f-icon">⭐</div>
+                        <div>
+                            <h4>Excelência Técnico</h4>
+                            <p>Técnicos certificados e atualizados constantemente nas principais marcas globais.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item hover-translate">
+                        <div class="f-icon">⏱️</div>
+                        <div>
+                            <h4>Agilidade</h4>
+                            <p>Diagnóstico rápido e prazos rigorosamente cumpridos para mitigar paradas.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item hover-translate">
+                        <div class="f-icon">🔎</div>
+                        <div>
+                            <h4>Transparência</h4>
+                            <p>Orçamento claro, direto e sem taxas ou custos ocultos na entrega.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item hover-translate">
+                        <div class="f-icon">🤝</div>
+                        <div>
+                            <h4>Atendimento Humanizado</h4>
+                            <p>Foco total na experiência e na necessidade específica de cada operação.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="infra-banner">
+        <div class="infra-overlay"></div>
+        <div class="infra-content scroll-reveal">
+            <span>Soluções Empresariais</span>
+            <h2>Sua empresa merece uma infraestrutura de movimentação confiável</h2>
+            <p>Oferecemos planos de manutenção preventiva e preditiva integrados para manter a produtividade do seu estoque sempre operando em nível máximo.</p>
+            <div class="infra-buttons">
+                <a href="https://wa.me/5514998284291" class="btn-cta btn-shine">Falar com um Especialista →</a>
+                <a href="#contato" class="btn-secondary">Ver Planos Empresariais</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="depoimentos" class="testimonials-section">
+        <div class="section-title scroll-reveal">
+            <span>O que dizem nossos clientes</span>
+            <h2>Depoimentos</h2>
+            <p class="subtitle">A satisfação dos nossos parceiros comerciais é o nosso maior selo de qualidade técnica.</p>
+        </div>
+        
+        <div class="testimonials-grid">
+            <div class="testimonial-box scroll-reveal">
+                <div class="stars">★★★★★</div>
+                <p class="dep-text">"Recuperaram o controlador de uma de nossas principais empilhadeiras que a concessionária havia dado como condenado. Serviço impecável e rápido."</p>
+                <div class="user-info">
+                    <div class="avatar text-pop">CM</div>
+                    <div>
+                        <h4>Carlos Mendes</h4>
+                        <span>Gerente Logístico</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-box scroll-reveal">
+                <div class="stars">★★★★★</div>
+                <p class="dep-text">"Atendimento muito transparente. Levaram o módulo para testes na bancada avançada da Grifo e me enviaram o relatório completo em vídeo antes de aprovar."</p>
+                <div class="user-info">
+                    <div class="avatar text-pop">AP</div>
+                    <div>
+                        <h4>Ana Paula Souza</h4>
+                        <span>Diretora de Operações</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-box scroll-reveal">
+                <div class="stars">★★★★★</div>
+                <p class="dep-text">"A manutenção preditiva deles salvou nosso turno de Black Friday. Detectaram uma falha intermitente no módulo lógico antes que o equipamento parasse."</p>
+                <div class="user-info">
+                    <div class="avatar text-pop">RL</div>
+                    <div>
+                        <h4>Roberto Lima</h4>
+                        <span>Supervisor de Frota</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="contact-section">
+        <div class="contact-layout">
+            <div class="contact-sidebar scroll-reveal">
+                <span>Fale Conosco</span>
+                <h2>Entre em Contato</h2>
+                <p>Pronto para resolver o problema do seu equipamento? Fale com nossa equipe técnica e garanta o seu orçamento sem burocracia.</p>
+                
+                <div class="info-list">
+                    <div class="info-card hover-translate">
+                        <span class="icon">📞</span>
+                        <div>
+                            <h5>Telefone / WhatsApp</h5>
+                            <p>(14) 99828-4291</p>
+                        </div>
+                    </div>
+                    <div class="info-card hover-translate">
+                        <span class="icon">📍</span>
+                        <div>
+                            <h5>Escopo de Atendimento</h5>
+                            <p>Logística de Coleta e Envio a Nível Nacional</p>
+                        </div>
+                    </div>
+                </div>
+                <a href="https://wa.me/5514998284291" target="_blank" class="wpp-direct-btn pulse-greeen">Chamar no WhatsApp</a>
+            </div>
+            
+            <div class="contact-form-box scroll-reveal">
+                <form id="grifoForm" class="interactive-form">
+                    <div class="form-grid-2">
+                        <input type="text" id="formNome" placeholder="Seu nome" required>
+                        <input type="text" id="formWpp" placeholder="WhatsApp" required>
+                    </div>
+                    <select id="formServico" required>
+                        <option value="">Selecione um serviço</option>
+                        <option value="Reparo de Controladores">Reparo de Controladores</option>
+                        <option value="Bancadas de Testes">Bancadas de Testes Avançadas</option>
+                        <option value="Manutenção Preventiva">Manutenção Preventiva/Preditiva</option>
+                    </select>
+                    <textarea id="formMensagem" rows="5" placeholder="Descreva o problema ou modelo do equipamento (Ex: Controlador Curtis, Linde, Toyota...)" required></textarea>
+                    <button type="submit" class="btn-submit btn-shine">Enviar Solicitação</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-brand scroll-reveal">
+                <img src="image_6a6c54.png" alt="Grifo Logo" class="footer-logo">
+                <p>Garantindo soluções confiáveis no reparo de controladores de empilhadeiras elétricas. Alta performance e continuidade logística.</p>
+            </div>
+            <div class="footer-links scroll-reveal">
+                <h4>Navegação</h4>
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#como-funciona">Como Funciona</a></li>
+                </ul>
+            </div>
+            <div class="footer-links scroll-reveal">
+                <h4>Serviços</h4>
+                <ul>
+                    <li><a href="#servicos">Reparos Eletrônicos</a></li>
+                    <li><a href="#servicos">Simulação em Carga</a></li>
+                    <li><a href="#servicos">Inspeção Preditiva</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom-bar">
+            <p>&copy; 2026 Grifo Controladores e Empilhadeiras. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <div class="live-notification" id="liveNotification">
+        <span class="live-dot alert-pulse"></span>
+        <p id="notificationText">Um novo atendimento foi iniciado agora através do site!</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
